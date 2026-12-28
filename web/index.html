@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Araştırma Panosu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<header id="hud">
+  <div class="stamp">DOSYA NO. 01</div>
+  <h1>Araştırma</h1>
+  <div id="count">0 ipucu · 0 bağlantı</div>
+</header>
+
+<div id="tip"><b>Kırmızı noktaya basılı tut</b> ve sürükle → yeni ipucu<br><small>Boş yere çift tıkla → sıfırdan nokta</small></div>
+
+<nav id="top"></nav>
+<div id="toolhint"></div>
+<nav id="tools"></nav>
+<nav id="zoom"></nav>
+<div id="cases"></div>
+<div id="chooser"></div>
+<div id="menu"></div>
+<div id="modal"></div>
+<div id="toast"></div>
+<div id="drop"><div>Resmi panoya bırak</div></div>
+<div id="err"></div>
+
+<div id="help">
+  <div class="panel">
+    <h2>Nasıl kullanılır</h2>
+    <dl>
+      <dt>Alttaki araçlar</dt><dd>İp (V) · Taşı (M) · Nokta (N) · Not (T) · Resim (R) · Sil (D)</dd>
+      <dt>Nokta / Not / Resim aracı</dt><dd>Bir yer seç, tıkla → oraya saplanır, kamera oraya kayar</dd>
+      <dt>Üstteki düğmeler</dt><dd>Araştırmalar (Ctrl+O) · Kaydet (Ctrl+S) · Yeni araştırma (boş pano)</dd>
+      <dt>İğneye basılı tut + sürükle</dt><dd>İp çek. Boş yere bırak → yeni nokta, başka iğneye bırak → bağla</dd>
+      <dt>Boş yere çift tıkla</dt><dd>Sıfırdan yeni nokta</dd>
+      <dt>Kartı sürükle</dt><dd>Taşı (Shift + iğne = kartsız noktayı taşı)</dd>
+      <dt>Sağ tık</dt><dd>Düzenle, resim ekle, renk, ipi kes, sil</dd>
+      <dt>Çift tıkla (kart)</dt><dd>Notu / resmi düzenle</dd>
+      <dt>Boş yeri sürükle · tekerlek</dt><dd>Kaydır · yakınlaştır</dd>
+      <dt>Sağ alttaki + / − · tuşlar + − Ctrl+0</dt><dd>Yakınlaştır · uzaklaştır · %100 (yüzdeye tıkla)</dd>
+      <dt>İnternet (sağ üst) / Resim aracı</dt><dd>Google · Bing · Pinterest · Yandex · DuckDuckGo sağdaki tarayıcıda açılır; resmin üstündeki 📌 Panoya as (ya da sağ tık / sürükle) ile panoya gelir</dd>
+      <dt>Resim sürükle-bırak / Ctrl+V</dt><dd>Panoya fotoğraf as (tarayıcıdan sürüklenen resimler de olur)</dd>
+      <dt>Ctrl+Z · Ctrl+Y · F · Del · F11</dt><dd>Geri al · yinele · hepsini göster · sil · tam ekran</dd>
+    </dl>
+    <p class="muted">Tıkla ve kapat</p>
+  </div>
+</div>
+
+<input type="file" id="file" accept="image/*" hidden>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+<script src="film.js"></script>
+</body>
+</html>
